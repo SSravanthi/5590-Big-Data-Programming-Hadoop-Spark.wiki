@@ -17,6 +17,7 @@ The two data sets are : word_list.txt and shakespear.txt.
 
 Now open the hue in cloudera browser then open the files location to view the appended file.
 
+[Appended File](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP1/Documentation/word_list.txt)
 
 # **Output Screenshot: Visualization in HUE**
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP1/Documentation/Hue%20Visualization.PNG)
