@@ -210,6 +210,30 @@ Output for Even Odd:
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP2/Documentation/EvenOdd_Output.PNG) 
 
 
+**Configurations/ steps followed:**
+
+* Install intelliJ in cloudera 
+
+* using terminal open the ide by giving - command "./idea.sh" by moving into bin folder of the intelliJ.
+
+* Opened the given source code.
+
+* Updated Pom.xml file with the existing java version in inteliji-maven.
+
+* Created Sample word document as a input file and run the given code for word count.
+
+* Created another java class file for evenodd and write the logic in map phase function to execute the evenodd numbers.
+
+* Now create one sample evenodd input file.
+
+* Pushed the data to Hadoop and executed the code.
+
+**Limitations:**
+
+* Error faced while launching the eclipse and then tried with intelij.
+
+* Errors while executing java version in maven pom.xml file, but solved by updating pom.xml file.
+
 **References:**
 
 1. https://www.youtube.com/watch?v=kF-63_2e1Kk
