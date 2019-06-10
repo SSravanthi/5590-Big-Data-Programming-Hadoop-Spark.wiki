@@ -1,12 +1,12 @@
  # **Module-1 : ICP3**
 
-# ** Problem Statement:**
+# **Problem Statement:**
 
 Matrix Multiplication using MapReduce in hadoop cloudera.
 
 # **Features:**
 
-# **Configurations: **
+# **Configurations:**
 
 * Install Virtual Box
 
