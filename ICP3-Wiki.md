@@ -6,6 +6,22 @@ Create a Map-Reduce algorithm that performs a Matrix Multiplication.
 
 # **Features:**
 
+**code:**
+
+In MatrixMultiply.main(), given input elements array is not greater than or equal to 2 it will show an error.
+
+By creating the configuration object to set dimensions for m,n,p
+
+Creating a java object as job to hold inputformat , outputformat, mapper class , reducer class.
+
+In Map.java file, n if condition 2 tuples.1 had created by passing i and k i,e is using dimensions of m,p of values in it and 2 tuple had. 
+
+created by parsing name of matrices,j and values.
+
+In else statement,tuple had created by parsing name of another matrix,j,k,values in it.
+
+In Reducer java file, By using hashmap creating two matrices as A and B as shuffle phase and adding the sum of products that were taken as input from map phase.
+
 # **Configurations:**
 
 * Install Virtual Box
@@ -45,14 +61,14 @@ MapReduce
 * All outputs are written to HDFS.
 
 
-
-
 Output:
 
 
 # **Limitations:**
 
 Faced errors while running the source code and in pom.xml file, updated the changes in pom.xml file
+
+By removing split method regex (',') ,it displays an error. and writes the input in comma format.
 
 # **References:**
 
