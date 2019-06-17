@@ -54,6 +54,8 @@ Sqoop is a transfer tool between Hadoop and SQL or Relational Databases. Using S
 
 [http://sqoop.apache.org/](http://sqoop.apache.org/)
 
+[https://www.tutorialspoint.com/sqoop/sqoop_installation.htm](https://www.tutorialspoint.com/sqoop/sqoop_installation.htm)
+
 [https://www.tutorialspoint.com/sqoop/index.htm](https://www.tutorialspoint.com/sqoop/index.htm)
 
 [https://hortonworks.com/apache/sqoop/#section_1](https://hortonworks.com/apache/sqoop/#section_1)
