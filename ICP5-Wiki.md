@@ -37,39 +37,39 @@ _part 1_
 
 ### **a. sqoop import from mysql to hadoop**
 
-`**sudo service mysqld start**`
+`sudo service mysqld start`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/1.%20start%20mysql.PNG)
 
-`**mysql -u root -pcloudera**`
+`mysql -u root -pcloudera`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/2.PNG)
 
-`**show databases;**`
+`show databases;`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/3.%20see%20databases%20in%20mysql.PNG)
 
-`**create database db1;**`
+`create database db1;`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/4.%20creating%20a%20db%20in%20mysql.PNG)
 
-`**use db1;**`
+`use db1;`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/5.%20use%20the%20db%20in%20sql.PNG)
 
-`**create table employee(emp_id INT NOT NULL AUTO_INCREMENT, emp_name VARCHAR(100), emp_salary INT, PRIMARY KEY(emp_id));**`
+`create table employee(emp_id INT NOT NULL AUTO_INCREMENT, emp_name VARCHAR(100), emp_salary INT, PRIMARY KEY(emp_id));`
 
 ![](  https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/6.%20create%20table%20in%20mysql.PNG)
 
-`**insert into employee values(1,"Sravanthi",500000),('2,"Sudha",7000000),(3,"Sharath",9000000);**`
+`insert into employee values(1,"Sravanthi",500000),('2,"Sudha",7000000),(3,"Sharath",9000000);`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/7.%20insert%20values%20to%20table%20in%20mysql.PNG)
 
-`**select * from employee;**`
+`select * from employee;`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/8.%20display%20all%20values%20in%20table.PNG)
 
-`**sqoop import --connect jdbc:mysql://localhost/db1 --username root --password cloudera --table employee --m 1**`
+`sqoop import --connect jdbc:mysql://localhost/db1 --username root --password cloudera --table employee --m 1`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/9.%20sqoop%20import%20from%20mysql%20to%20hadoop.PNG)
 
@@ -78,19 +78,19 @@ _part 1_
 
 ### **b. sqoop export from hadoop to mysql**
 
-`**hadoop fs -ls**`
+`hadoop fs -ls`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/11.%20display%20list%20of%20files%20to%20check%20the%20new%20imported%20file%20in%20hadoop.PNG)
 
-`**hadoop fs -ls employee/**`
+`hadoop fs -ls employee/`
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/12.%20display%20of%20particular%20moved%20file.PNG)
 
-`**hadoop fs -cat employee/* **`
+`hadoop fs -cat employee/*`
 
 ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/Documentation/Task1/13.%20display%20the%20values%20of%20file%20in%20hadoop.PNG)
 
-`**mysql> create table student(emp_id INT NOT NULL AUTO_INCREMENT, emp_name VARCHAR(100), emp_salary INT, PRIMARY KEY(emp_id));**`
+`mysql> create table student(emp_id INT NOT NULL AUTO_INCREMENT, emp_name VARCHAR(100), emp_salary INT, PRIMARY KEY(emp_id));`
 
 `sqoop export --connect jdbc:mysql://localhost/db1 --username root --password cloudera --table student --export-dir employee/part-m 0000;`
 
