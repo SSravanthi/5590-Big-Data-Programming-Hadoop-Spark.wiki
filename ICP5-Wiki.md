@@ -159,7 +159,10 @@ _part 2_
 
 **Task 3: **
 
-_part 3_
+Create a table in mysql and load the data by using queries as shown below.
+perform sqoop  import command move the data from sql to hive table through sqoop.
+Then perform 3 queries for wordcount, statistics and identifying pattern. 
+
 
 ### **sqoop import from sql to hive - shakespear dataset**
 
