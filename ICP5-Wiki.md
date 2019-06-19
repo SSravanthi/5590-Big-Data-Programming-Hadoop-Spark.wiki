@@ -105,7 +105,10 @@ _part 1_
 
 **Task 2: **
 
-_part 2_
+* Perform sqoop export of a table from hive to mysql.
+
+* perform sqoop import from mysql to hive.
+
 
 ### a. sqoop export from hive to sql
 
@@ -159,9 +162,11 @@ _part 2_
 
 **Task 3: **
 
-Create a table in mysql and load the data by using queries as shown below.
-perform sqoop  import command move the data from sql to hive table through sqoop.
-Then perform 3 queries for wordcount, statistics and identifying pattern. 
+* Create a table in mysql and load the data by using queries as shown below.
+
+* perform sqoop  import query from sql to hive.
+
+* Perform 3 queries for wordcount, statistics and identifying pattern. 
 
 
 ### **sqoop import from sql to hive - shakespear dataset**
