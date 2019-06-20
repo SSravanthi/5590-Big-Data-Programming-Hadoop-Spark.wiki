@@ -114,7 +114,7 @@ For books dataset as above perform the below set of solr commands and perform th
 
 ### j. Query to fetch the partial search.
 
-https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/Documentation/Books/regex.PNG
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/Documentation/Books/regex.PNG)
 
 
 ## **Limitations:**
