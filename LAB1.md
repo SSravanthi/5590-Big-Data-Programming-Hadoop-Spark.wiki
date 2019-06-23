@@ -8,7 +8,7 @@
 
 * Sravanthi Somalaraju - 29
 
-**Introduction**
+# **Introduction**
 
 This report is about the Aapche Hadoop MapReduce functionalties on different applications and performing queries on a dataset using hive & solr.
 
@@ -49,10 +49,6 @@ For this task, we have taken the input to find the mutual friends of 5 users (A,
 
 **Code Snippets and Explaination:**
 
-**Workflow:**
-
-**Code Snippets and Explaination:**
-
 **Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
 
 
@@ -80,7 +76,9 @@ Here we are giving two documents as input which has few lines of text in the doc
 
 **Workflow:**
 
+
 **Code Snippets and Explaination:**
+
 
 **Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
 
@@ -89,6 +87,7 @@ Here we are giving two documents as input which has few lines of text in the doc
 
 
 **Main Function:** In main function, we are running the jobs for map and reduce.
+
 
 **Output:**
 
@@ -119,52 +118,58 @@ Here we are giving two documents as input which has few lines of text in the doc
 
 * c.Record the time execution for the queries.Write a report including your algorithm and result screenshots.
 
+**Input:**
+
+Here we are taking the data set of superheroes and performing the below queries.
+
+**Workflow:**
+
+**Queries using HIVE:**
+
+1. 
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+**Queries using Solr:**
+
+1. 
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
 
 
+**Conclusion:**
 
 
-Output
-
-
-
-
-
-Workflow
-
-
-
-
-
-
-
-
-
-
-
-
-Output
-
-
-
-
-
-
-
-
-
-
-Approach:
-
-
-Workflow
-
-
-
-Output
-
-
-
-Conclusion:
-
-
-References:
+**References:**
