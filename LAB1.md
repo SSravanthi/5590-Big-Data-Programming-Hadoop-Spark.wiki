@@ -45,22 +45,32 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
 
 For this task, we have taken the input to find the mutual friends of 5 users (A, B, C, D, E)
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBInput.PNG)
+
 **Workflow:**
 
 **Code Snippets and Explaination:**
 
 **Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendMapperclass.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendMapperclass1.PNG)
 
 **Reduce Function:** In Reduce functions we are passing the Map results, then reducer is displaying the list of friends when a user is visited.
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendReducerclass.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendReducerclass1.PNG)
 
 **Main Function**: In main function, we are running the jobs for map and reduce.
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBMainfunction.PNG)
 
 
 **Output:**
 
-
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBoutput.PNG)
 
 2. Counting and Summing of different documents.
 
@@ -73,24 +83,27 @@ For reference, use the image above and show your implementation through map-redu
 **Input:**
 
 Here we are giving two documents as input which has few lines of text in the document. 
+input file -> doc1 & doc2
 
 **Workflow:**
 
-
 **Code Snippets and Explaination:**
-
 
 **Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/Count%20Sum%20-%20Map%20class.PNG)
 
 **Reduce Function:** In Reduce functions we are passing the Map results, then reducer is displaying the list of friends when a user is visited.
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/Count%20Sum%20Reducer%20class.PNG)
 
 **Main Function:** In main function, we are running the jobs for map and reduce.
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/Count%20Sum%20Main%20class.PNG)
 
 **Output:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/Counting%20and%20Summing.PNG)
 
 
 3. Consider one of the following use cases.
@@ -120,53 +133,87 @@ Here we are giving two documents as input which has few lines of text in the doc
 
 **Input:**
 
-Here we are taking the data set of superheroes and performing the below queries.
+Here we are taking the data set of superheroes and superpowers for performing the below queries.
 
 **Workflow:**
 
 **Queries using HIVE:**
 
-1. 
+Loading of the datasets of superpowers.csv & superheroes.csv:
 
-2.
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/loadibg%20into%20s-powers.png)
 
-3.
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/loading%20into%20s-heros.png)
 
-4.
+Hive Table creation for the above datasets.
 
-5.
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/s-power%20table%20creation.png)
 
-6.
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/sheros%20table%20creation.png)
 
-7.
+Set of 10 queries performed:
 
-8.
+1. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q1.png)
 
-9.
+2. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q2.png)
 
-10.
+3. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q3.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q3-OP.png)
+
+4. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1_Q4.png)
+
+5. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q5.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q5-OP.png)
+
+6. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q6.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q6-OP.png)
+
+7. ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q7.png)
+
+8. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q8.png)
+
+9. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q9.png)
+
+10. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q10.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q10-OP.png)
 
 **Queries using Solr:**
 
-1. 
+For the superheroes dataset solr queries are performed. Schema is updated.
 
-2.
+**INPUT:** Below are commands used for solr
 
-3.
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/terminal%20commands.png)
 
-4.
+**Load of data:**
 
-5.
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/loaded%20data.png)
 
-6.
+set of 10 queries performed:
 
-7.
+1. ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q1.png)
 
-8.
+2. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q2.png)
 
-9.
+3. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q3.png)
 
-10.
+4. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q4.png)
+
+5. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q5.png)
+
+6. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q6.png)
+
+7. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q7.png)
+
+8. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q8.png)
+
+9. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q9.png)
+
+10. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q10.png)
 
 
 **Conclusion:**
