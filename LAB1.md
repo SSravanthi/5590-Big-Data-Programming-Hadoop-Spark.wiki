@@ -234,22 +234,41 @@ set of 10 queries performed:
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q3.png)
 
-4. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q4.png)
+4. Query 
 
-5. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q5.png)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q4.png)
 
-6. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q6.png)
+5 Query
 
-7. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q7.png)
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q5.png)
 
-8. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q8.png)
+6 Query
 
-9. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q9.png)
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q6.png)
 
-10. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q10.png)
+7 Query
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q7.png)
+
+8 Query
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q8.png)
+
+9 Query
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q9.png)
+
+10 Query
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q10.png)
 
 
 **Conclusion:**
 
+MapReduce Algorithms are used to perform the counting and summing, finding common friends. Using Hive and solr we performed queries on datasets.
 
 **References:**
+
+[https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/](https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/)
+
+[http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation](http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation)
