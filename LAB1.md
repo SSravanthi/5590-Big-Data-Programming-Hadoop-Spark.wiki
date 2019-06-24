@@ -85,6 +85,10 @@ For reference, use the image above and show your implementation through map-redu
 Here we are giving two documents as input which has few lines of text in the document. 
 input file -> doc1 & doc2
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/input-doc1.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/input-doc2.PNG)
+
 **Workflow:**
 
 **Code Snippets and Explaination:**
