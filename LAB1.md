@@ -275,4 +275,4 @@ MapReduce Algorithms are used to perform the counting and summing, finding commo
 
 Visit the video :  [https://youtu.be/IxcgdgMW3-8](https://youtu.be/IxcgdgMW3-8)
 
-Visit the source code: 
+Visit the [Source code](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/tree/master/LAB1)
