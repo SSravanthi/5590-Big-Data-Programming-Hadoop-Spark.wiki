@@ -272,3 +272,7 @@ MapReduce Algorithms are used to perform the counting and summing, finding commo
 [https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/](https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/)
 
 [http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation](http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation)
+
+Visit the video :  [https://youtu.be/IxcgdgMW3-8](https://youtu.be/IxcgdgMW3-8)
+
+Visit the source code: 
