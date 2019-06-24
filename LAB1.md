@@ -230,7 +230,9 @@ set of 10 queries performed:
 
  ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q2.png)
 
-3. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q3.png)
+3. Range query on height 
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q3.png)
 
 4. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q4.png)
 
