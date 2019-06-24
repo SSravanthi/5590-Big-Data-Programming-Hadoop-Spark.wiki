@@ -157,31 +157,54 @@ Hive Table creation for the above datasets.
 
 Set of 10 queries performed:
 
-1. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q1.png)
+1. Query1: Displays the name and eye color of the supplerheroes whose weight is greater than 50 and female.
 
-2. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q2.png)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q1.png)
 
-3. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q3.png)
+2. Query2: Displays the Race and average height of superheroes whose skin color is green and grouped on the bases of race and name.
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q2.png)
+
+3. Query3: Displays the name, height and weight of superheroes, sorted by height and limited to 10
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q3.png)
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q3-OP.png)
 
-4. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1_Q4.png)
+4. Query4: Displays the name, hair color of superheroes who are bad and female and grouped on the bases of name and hair 
+   color.
 
-5. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q5.png)
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1_Q4.png)
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q5-OP.png)
+5. Query5: Displays hero names from superpowers and gender, race from superheroes table by joining them on names column who has agility superpower who belongs to human race and female
 
-6. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q6.png)
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q5.png)
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q5-OP.png)
+
+6. Query6: Displays hero names from superpowers and gender, height and hair color from superheroes table by joining them 
+   on names column who are omniscient and sorted on bases of height and limited 10
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q6.png)
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q6-OP.png)
 
-7. ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q7.png)
+7. Query7: Displays everything belongs to superhero named Amazo from two tables 
 
-8. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q8.png)
 
-9. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q9.png)
+ ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q7.png)
 
-10. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q10.png)
+8. Query8: Displays distinct eye color from superheroes
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q8.png)
+
+9. Query9: Displays the name of superheroes which has duplicate values
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q9.png)
+
+10. Query10:Displays the name, gender, publisher, alignment of superheroes who are bad and male and published by either Marvel Comics or DC Comics.
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q10.png)
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Hive/T1-Q10-OP.png)
 
@@ -199,9 +222,13 @@ For the superheroes dataset solr queries are performed. Schema is updated.
 
 set of 10 queries performed:
 
-1. ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q1.png)
+1. Female, bad superheroes
 
-2. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q2.png)
+ ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q1.png)
+
+2. Display the fields name, alignment, height, weight whose name matches with man using a regular expression
+
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q2.png)
 
 3. ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Solr/Q3.png)
 
