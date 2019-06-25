@@ -91,6 +91,8 @@ input file -> doc1 & doc2
 
 **Workflow:**
 
+
+
 **Code Snippets and Explaination:**
 
 **Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
@@ -266,6 +268,23 @@ set of 10 queries performed:
 **Conclusion:**
 
 MapReduce Algorithms are used to perform the counting and summing, finding common friends. Using Hive and solr we performed queries on datasets.
+
+**Team Contribution:**
+
+* Task 1 done by Sravanthi Somalaraju (29) ( program and implementation)-100%
+
+* Task 2 done by Anusha Mupalla (19) ( program and implementation)-100%
+
+* Task 3 done by Anusha Konakalla (11) ( Queries for hive, solr and implementation)-100%
+
+* Github Wiki done by Anusha mupalla(19)-100%
+
+* Video is done by Sravanthi Somalaraju (29)-100%
+
+* Diagram done by Anusha Konakalla (11)-100%
+
+* Report done by Anusha konakalla(11)-50% and Sravanthi somalaraju(29)-50%
+
 
 **References:**
 
