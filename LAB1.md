@@ -91,7 +91,7 @@ input file -> doc1 & doc2
 
 **Workflow:**
 
-
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/CountSumming/Logic.PNG)
 
 **Code Snippets and Explaination:**
 
