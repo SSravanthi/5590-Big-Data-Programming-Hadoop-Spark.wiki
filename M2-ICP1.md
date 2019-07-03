@@ -93,8 +93,9 @@ _**5. Take Action: **This action will display the output in the given number of 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/Task1-Take%20action.PNG)
 
 **Task 2: Secondary Sorting**
+We are performing the partitioning of the map values which will do group by with comparing the common values as  a KEY and the tuple values will be taken as VAlUES .
 
-Input:
+**Input:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/Input1.PNG)
 
@@ -119,7 +120,7 @@ Input:
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/Bonus-CharcterCount.PNG)
 
-**Video Link: ** https://youtu.be/a_g-HvM6MGI
+**Video Link:** https://youtu.be/a_g-HvM6MGI
 
 **Reference Links:**
 
