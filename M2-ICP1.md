@@ -96,7 +96,7 @@ _**5. Take Action: **This action will display the output in the given number of 
 
 Input:
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/input1.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/Input1.PNG)
 
 **Code:**
 
@@ -119,6 +119,7 @@ Input:
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/Bonus-CharcterCount.PNG)
 
+**Video Link: ** https://youtu.be/a_g-HvM6MGI
 
 **Reference Links:**
 
