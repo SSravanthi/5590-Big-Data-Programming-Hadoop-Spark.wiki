@@ -94,12 +94,20 @@ _**5. Take Action: **This action will display the output in the given number of 
 
 **Task 2: Secondary Sorting**
 
+Input:
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/input1.PNG)
+
 **Code:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/secondarysortingcode.PNG)
 
 **Output:**
+
+
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/Task2-SecondarySorting.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-ICP1/Documentation/secondarysort.PNG)
 
 **Bonus : Character Count**
 
