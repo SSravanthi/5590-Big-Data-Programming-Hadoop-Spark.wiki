@@ -23,41 +23,64 @@ Merge sorting: This is one of the sorting technique of the data structures. In a
 
 Here i have performed merge sort using spark RDD Transformation just by sortBYKey 
 
-### CODE:
+**CODE:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MSORT%20code%20with%20sortbykey.PNG)
 
-### INPUT:
-The given input array is : []
+**INPUT:**
+
+The given input array is : [39,14,56,22,17,1,8]
  And sorted the each element by ascending using sortByKey
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MSORT%20input.PNG)
 
-### OUTPUT:
+**OUTPUT:**
+
+sorted output is: [1,8,14,17,22,39,56]
 
 ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MergeSort%20with%20sortbykey.PNG)
 
 Here i have performed merge sort algorithm using spark context
 
-### CODE:
+**CODE:**
+
+Considered Input array: [34,55,16,9,56,11,78,19,82]
+
+So from the given array it will divide the elements by n/2 lengths
+
+Left array will be :[34,55,16,9,56] -> it will further divides into half, Left array :[34,55,16] -> [34,55] &[16] -> [34] [55] [16]  & Right array: [9,56] -> [9] [56]
+
+Right array will be: [11,78,19,82] -> it will further divides into half, Left array :[11,78] -> [11] [78] & Right array: [19,82] -> [19] [82]
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MergeSort.PNG)
 
-Sorting function
+**Sorting function**
+
+By doing the sorting function on the above divided elements 
+
+it will give left half sorted values: [9,16,34,55,56]
+
+Right half sorted values:[11,19,78,82]
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/sortingarray.PNG)
 
-Merge Function
+**Merge Function**
+
+Now this will do merge of the both halves and perform sorting on both halves
+
+[9,11,16,19,34,55,56,78,82]
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/Merge.PNG)
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/Merge%20continuation.PNG)
 
-### INPUT:
-The given input array is : [ ]
+**INPUT:**
+
+The given input array is : [34,55,16,9,56,11,78,19,82]
+
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MergeSort%20input%20code.PNG)
 
-### OUTPUT:
+**OUTPUT:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MergeSorting.PNG)
 
