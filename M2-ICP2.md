@@ -32,7 +32,7 @@ Here i have performed merge sort using spark RDD Transformation just by sortBYKe
 The given input array is : [39,14,56,22,17,1,8]
  And sorted the each element by ascending using sortByKey
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MSORT%20input.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/MSORT.PNG)
 
 **OUTPUT:**
 
