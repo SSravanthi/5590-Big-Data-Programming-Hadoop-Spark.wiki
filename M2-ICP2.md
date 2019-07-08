@@ -95,6 +95,8 @@ By using FIFO we dequeue the first element in queue and mark it as visited in th
 
 ### INPUT:
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/BFS%20image.jpg)
+
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/BFS%20input.PNG)
 
 ### OUTPUT:
@@ -102,7 +104,7 @@ By using FIFO we dequeue the first element in queue and mark it as visited in th
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2%20-%20ICP2/Documentation/BFS%20output.PNG)
 
 
-I have attached the link of the video for ICP2 Module 2 here. Link is: 
+I have attached the link of the video for ICP2 Module 2 here. Link is: [https://youtu.be/RVZWjWG5e6w](https://youtu.be/RVZWjWG5e6w)
 
 
 
