@@ -59,9 +59,9 @@ Code and Output:
 
 
 
-**4.Apply Union operation on the dataset and order the output by CountryName alphabetically. **
+**4.Apply Union operation on the dataset and order the output by CountryName alphabetically.**
 
-**Union Operation: **Created two dataframes and performed union operation using those both dataframes.
+**Union Operation:** Created two dataframes and performed union operation using those both dataframes.
 
 **a. Creating Dataframes**
 
