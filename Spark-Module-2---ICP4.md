@@ -24,22 +24,54 @@ Generating the streaming data from log files
 
 **CODE:**
 
-**Input:**
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task1%20file%20code.PNG)
 
+LogFilesStreaming.scala:
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task1%20stream%20code.PNG)
+
+**Input:**
+" Lorem.txt.txt"
 
 **OUTPUT:**
+
+Log files are generated
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%201%20op.PNG)
+
+streaming data, Word count is displayed 
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%201%20op1.PNG)
 
 **Task 2:**
 
 Generating the streaming data from the command prompt using TCP socket 
 
+give command "nc " in prompt
+Then give nc -l -p <port number>
+
+enter the text in the cmd prompt
+
 **CODE:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/Task2%20code.PNG)
+
 **Input:**
+
+" Input is given in the command prompt"
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%202%20input.PNG)
 
 
 **OUTPUT:**
 
+spark streaming displayed the Word count for the input given in command prompt
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%202%20op1.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%202%20op2.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%202%20op3.PNG)
 
 **Limitations:**
 
