@@ -37,11 +37,13 @@ LogFilesStreaming.scala:
 
 Log files are generated
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%201%20op.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%201%20op1.PNG)
 
 streaming data, Word count is displayed 
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%201%20op1.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%201%20op.PNG)
+
+
 
 **Task 2:**
 
