@@ -42,17 +42,17 @@ Code and Output:
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Import%20dataset.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Import%20dataset.PNG)
 
 **2.Query for "Save data to file."**
 
 **Code: **saved the Union dataframes to a temp.paraquet
 
- ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Save%20data%20to%20file.PNG)
+ ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Save%20data%20to%20file.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/saved%20uniondf%20to%20temp%20file.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/saved%20uniondf%20to%20temp%20file.PNG)
 
 3.Check for Duplicate records in the dataset.
 
@@ -67,45 +67,45 @@ Code and Output:
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Create%20Dataframes.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Create%20Dataframes.PNG)
 
 **Output of df1 and df2:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/df1.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/df1.PNG)
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/df2.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/df2.PNG)
 
 **b. Union Operation:**
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Perform%20Union%20on%20two%20dataframes.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Perform%20Union%20on%20two%20dataframes.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Unionof%20df1%20and%20df2.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Unionof%20df1%20and%20df2.PNG)
 
 **c. Query for "OrderBy" Country Name**
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Order%20By%20country%20for%20union.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Order%20By%20country%20for%20union.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/OrderBy%20Country%20on%20Uniondf.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/OrderBy%20Country%20on%20Uniondf.PNG)
 
 
 **5.Use Groupby Query based ontreatment.**
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/GroupBy%20query%20for%20treatment%20column.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/GroupBy%20query%20for%20treatment%20column.PNG)
 
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/GroupByTreatment.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/GroupByTreatment.PNG)
 
 ## Task 2:
 
@@ -121,33 +121,33 @@ Create or replace the dataframe
 
 perform join operation on both replaced dataframes : data and info
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Join%20query.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Join%20query.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Join.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Join.PNG)
 
 **Query for INNER JOIN:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/InnerJoin%20Query.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/InnerJoin%20Query.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/InnerJoin.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/InnerJoin.PNG)
 
 **Aggregate functions: Max and Avg of age column**
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Aggregate%20functions%20MAX%20AVG.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Aggregate%20functions%20MAX%20AVG.PNG)
 
 **Output : Max of age**
 
-![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Max%20age.PNG)
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Max%20age.PNG)
 
 **Output : Avg of age**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Average.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Average.PNG)
 
 
 ## 2.Query to fetch 13th Row in the dataset. 
@@ -158,11 +158,11 @@ I have used take(13).last to display the row from my dataset.
 
 ".last" will consider to display the last row of the first 13 records in the dataset.
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/display%2013th%20row%20in%20dataset.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/display%2013th%20row%20in%20dataset.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/13throw.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/13throw.PNG)
 
 
 ## Task –3: (bonus)
@@ -175,24 +175,24 @@ In parseLine method i have taken three columns of my dataset and passing them as
 
 Then by using map transformation and parsing to "toDF" to display as dataframe
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Bonus-Parseline.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Bonus-Parseline.PNG)
 
 **Output:**
 
 Displaying the columns " AGE, GENDER, COUNTRY "
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Bonus.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Bonus.PNG)
 
 
 **Query to Print Schema:**
 
 **Code:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/print%20schema.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/print%20schema.PNG)
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M3-ICP3/Documentation/Schema.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/Documentation/Schema.PNG)
 
 
 **References:**
