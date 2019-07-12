@@ -75,6 +75,11 @@ spark streaming displayed the Word count for the input given in command prompt
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/Documentation/task%202%20op3.PNG)
 
+
+**Video Link:** 
+
+Here i am attaching the video link for this ICP.. [https://youtu.be/r_B5TZXyhoc](https://youtu.be/r_B5TZXyhoc)
+
 **Limitations:**
 
 Faced few System errors and after changing the loop in file.scala able to generate the log files and able to get the streaming data
