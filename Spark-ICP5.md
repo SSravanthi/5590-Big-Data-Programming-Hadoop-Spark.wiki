@@ -49,6 +49,12 @@ https://umkc.box.com/s/1drojp9ndqhlpee0gdvuvwuygk8phdyb
 
 **Features:**
 
+* Install Intellij
+
+* Install Spark
+
+* Install GraphFrames jar packages
+
 **Code and Output Snippets:**
 
 **Task 1:**
