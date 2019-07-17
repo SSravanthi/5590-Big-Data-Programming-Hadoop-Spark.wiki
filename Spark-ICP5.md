@@ -1,8 +1,11 @@
 ## Module 2: ICP5
 
 **Overview:**
+GraphX and Graph Frames for distribution of data
 
 **Approach:**
+
+By using graphframes we are performing queries  to find motifs(inner pattern of graph), indegree, outdegree, vertice degree etc.,
 
 **Given Problem Statement:**
 
@@ -95,8 +98,7 @@ Schema:
 
 **Output:**
 
-
-
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Station%20Vertices%20Output.PNG)
 
 **8.Show some edges**
 
@@ -111,6 +113,7 @@ Schema:
 ![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/InDegree_code.PNG)
 
 **output:**
+
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Indegree%20Output.PNG)
 
 **10.Vertex out-Degree**
