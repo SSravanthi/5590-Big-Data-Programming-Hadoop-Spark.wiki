@@ -6,7 +6,7 @@
 
 **Given Problem Statement:**
 
-Part –1:
+**Part –1:**
 
 1.Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.
 
@@ -30,7 +30,8 @@ Part –1:
 
 11.Apply the motif findings.
 
-Bonus
+**Bonus**
+
 1.Vertex degree
 
 2. what are the most common destinations in the dataset from location to location.
@@ -72,6 +73,7 @@ Schema:
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Remove%20duplicates_code.PNG)
 
 **Output:**
+
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Distinct%20Output.PNG)
 
 **4.Name Columns**
@@ -93,7 +95,7 @@ Schema:
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Vertices%20Output.PNG)
+
 
 
 **8.Show some edges**
@@ -102,7 +104,7 @@ Schema:
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Edges%20Output.PNG)
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Edges%20Trip%20Output.PNG)
 
 **9.Vertex in-Degree**
 
@@ -159,7 +161,11 @@ Schema:
 
 **Output:**
 
-![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Edges%20Trip%20Output.PNG)
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Vertices%20Output.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/Documentation/Edges%20Output.PNG)
+
+
 
 **Limitations:**
 
