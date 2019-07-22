@@ -1,4 +1,4 @@
-# **Module-1: LAB1**
+# **Module-1: LAB2**
 
 **Team Members**
 
@@ -56,21 +56,18 @@ For this task, we have taken the input to find the mutual friends of 5 users (A,
 
 **Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendMapperclass.PNG)
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendMapperclass1.PNG)
+
 
 **Reduce Function:** In Reduce functions we are passing the Map results, then reducer is displaying the list of friends when a user is visited.
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendReducerclass.PNG)
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBFriendReducerclass1.PNG)
 
 **Main Function**: In main function, we are running the jobs for map and reduce.
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBMainfunction.PNG)
+
 
 
 **Output:**
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBoutput.PNG)
+
