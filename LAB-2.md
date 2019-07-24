@@ -53,8 +53,7 @@ Ref: https://snap.stanford.edu/data/egonets-Facebook.html
 
 For this task, we have taken the input to find the mutual friends of 5 users (A, B, C, D, E)
 
-**Input:**
-
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/Input%201.PNG)
 
 **Workflow:**
 
@@ -62,25 +61,31 @@ For this task, we have taken the input to find the mutual friends of 5 users (A,
 
 1.importing modules from spark
                                                      
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/Import%20libraries.PNG)
 
 2.Creating spark context and adding logger to remove error information from console
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/spark_conf%20and%20set%20app%20name.PNG)
 
 3.Loading file path into sparkContext
 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/Read%20input%20file.PNG)
 
 4.Mapper function in which text is splitter into lines and assigning to key value pairs using map transformation in spark.
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/mapperfunction.PNG)
 
 5.Reducer function in which accumulator to hold the common pairs using intersect action in spark.
 
-
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/reducerfunction.PNG)
 
 6.Using flatmap transformation in which to map 0 or more than one output values to assign for keys ,reducebykey as a spark action and store the textfile using for loop
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/flatmap%20and%20save%20data%20to%20file.PNG)
 
 **Output:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/FB_FriendFinder/Output%201.PNG)
 
 # **2. Create  a  Spark  DataFrame  using   datasets and perform queries**
 
@@ -93,45 +98,7 @@ For this task, we have taken the input to find the mutual friends of 5 users (A,
 ** Output:**
 
  
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-   
-
-
- 
-  
-
-
 # **3. Twitter Streaming using spark**
-
- 
 
 
 **Workflow:**
@@ -141,56 +108,89 @@ For this task, we have taken the input to find the mutual friends of 5 users (A,
 
  ** Output:**
 
-
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task%203/task3-streaming%20data.png)
  
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task%203/task3.png)
 
 
 # **4. PangRank**
  
-
 **Workflow:**
 **Code snippets and explanation:**
-** Output:**
 
- 
+_Import Packages and spark libraries_
 
- 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/import%20packages.PNG)
 
- 
+_Set spark context_
 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/set%20appname%20and%20spark%20context.PNG)
 
-	 
+_Set Logger level_
 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Loglevel.PNG)
 
+_Import the dataset (Nashville meetup)_
 
- 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/ImportDaataset.PNG)
 
- 
+_Print Schema_
 
- 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Schema_code.PNG)
 
- 
+_Output for schema_
 
- 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Schema_output.PNG)
 
-  
+_Create or Replace temp view _
 
- 
+![](  https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/createorreplacetempview.PNG)
 
+_Output Graph dataframe_
 
- 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/outputgraphdataframe.PNG)
 
- 
+_Ouput for Vertices and edges that cached in graph_
 
- 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Vertices%20show_output.PNG)
 
- 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Edges%20show_output.PNG)
 
- 
+_Distinct count of vertices and edges Output:_
 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/distinct_output.PNG)
 
-	
+_PageRank using tolerance:_
 
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/PageRank%20with%20tolerance%20_code.PNG)
+
+_Output for pagerank using tolerance vertices , edges_
+
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Pagerank%20with%20tolerance_vertices.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/PageRank%20with%20tolerance_edges_output.PNG)
+
+_PageRank using max iterations_
+
+![]( https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/PageRank%20with%20maxIterations_code.PNG)
+
+_Output:_
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/PageRank%20with%20maxIterations_vertices_output.PNG)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/PageRank%20with%20maxIterations_edges_output.PNG)
+
+_PageRank on personalized _
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/pagerank%20for%20specific%20groupid.PNG)
+
+_Save data to file_
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Save%20data%20to%20file-code.PNG)
+
+_Output:_
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/PageRank/Saved%20Files_output.PNG)
 
 ### **2.Advantages of using graphx instead of RddS**
 **Speed:**
