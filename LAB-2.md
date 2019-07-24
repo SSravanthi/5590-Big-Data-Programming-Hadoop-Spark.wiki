@@ -91,22 +91,51 @@ For this task, we have taken the input to find the mutual friends of 5 users (A,
 
 **Approach:**
 
- 
-   
 **Workflow:**
-**Codesnippets and explaination:**
-** Output:**
+**Code and Output snippets:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/q.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/q1.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/q2.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/q3.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q4.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/q5.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q6.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q7.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q8.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q9.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q10.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q11.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/Q12.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/rdd1%2Cdf1.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/rdd2%2Cdf2.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/rdd3%2Cdf3.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/rdd4%2Cdf4.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/rdd5%2Cdf5.png)
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task2/schemas.png)
  
 # **3. Twitter Streaming using spark**
 
-
 **Workflow:**
-**Code snippets and explaination:**
-
-
-
- ** Output:**
+**Code and Output snippets:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB2/Documentation/Task%203/task3-streaming%20data.png)
  
