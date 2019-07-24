@@ -12,6 +12,8 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 
 **Code:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/NaiveBayes_Code.PNG)
+
 **Output:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/NaiveBayes_output.PNG)
@@ -19,6 +21,8 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 **b.Decision Tree**
 
 **Code:**
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/decision_code.PNG)
 
 **Output:**
 
@@ -28,6 +32,8 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 
 **Code:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/RandomForest_code.PNG)
+
 **Output:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/RandomForest_Output.PNG)
@@ -36,8 +42,9 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 
 **a.KMeans**
 
-
 **Code:**
+
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/Kmeans_code.PNG)
 
 **Output:**
 
@@ -49,6 +56,8 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 
 **Code:**
 
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/Linear_code.PNG)
+
 **Output:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/linear%20_output.PNG)
@@ -58,13 +67,11 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 **b.Logistic Regression**
 
 **Code:**
+![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/Logistic_code.PNG)
 
 **Output:**
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/Logistic_output.PNG)
-
-## **Features:**
-
 
 ##**Reference:**
 
