@@ -10,21 +10,24 @@
 
 # **Introduction**
 
-This report is about the Aapche Hadoop MapReduce functionalties on different applications and performing queries on a dataset using hive & solr.
+This report is about the Apache Spark using Scala as a programming language to perform tasks and queries by parsing data into spark context.
 
 # **Objective:**
 
-The main goal of this lab work is to create exposure on the hadoop concepts like mapreduce,word count, different queries execution on different data sets using hive and solr. 
+The main goal of this lab work is to create exposure on the Spark inbuilt libraries like SparkSession, Dataframe, Sparkstreaming and Graphframe on different data sets using scala and performing queries.
 
 By using the above concepts, below are the tasks performed.
 
-* To perform MapReduce Algorithm on Facebook and find the mutual friends of friends to an user
+•To perform Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
 
-* To perform the word counting from multiple documents and do summing of the words of different documents.
+•To perform the queries on datasets by creating Spark Dataframe.
 
-* To perform 10 queries on the given datasets by using hive and Solr.
+•To perform Word-Count on Twitter Streaming Data using Spark.
 
-Problem Statement:
+•To perform Page Rank on the given dataset by using Spark Graphx.
+
+
+# **Problem Statement:**
 
 ## **1. Hadoop MapReduce Algorithm**
 
@@ -33,6 +36,8 @@ Implement MapReduce algorithm for finding Facebook common friends problem and ru
 b)Use the following dataset to run your program:https://umkc.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50
 
 c)Write a report including your algorithm and result screenshots.
+
+**Approach:**
 
 Finding  Facebook  common  friends: Facebook  has  a  list  of  friends  (note  that  friends  are  a  bi-directional thing on Facebook. If I'm your friend, you're mine). They also have lots of disk space and  they  serve  hundreds  of  millions  of  requests every  day.  Theyhavedecided  to  pre-compute calculations  when  they  can  to  reduce  the  processing  time  of  requests.  One  common  processing request  is  the  "You  and  Joe  have  230  friends  in  common"  feature.  When  you  visit  someone's profile, you see a list of friends that you have in common. We're going to use MapReduce so that we can calculate everyone's common friends once a day and store those results. Later on,it's just a quick lookup. We've got lots of disk, it's cheap.Example (What is the Key/Value Pair?)
 
@@ -48,26 +53,185 @@ Ref: https://snap.stanford.edu/data/egonets-Facebook.html
 
 For this task, we have taken the input to find the mutual friends of 5 users (A, B, C, D, E)
 
-![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/LAB1/Documentation/Facebook/FBInput.PNG)
+**Input:**
+
 
 **Workflow:**
 
 **Code Snippets and Explaination:**
 
-**Map Function:** Since Map function works (key,values), we are passing user as key and it's friends as values.
+1.importing modules from spark
+                                                     
+
+2.Creating spark context and adding logger to remove error information from console
+
+
+3.Loading file path into sparkContext
+
+
+4.Mapper function in which text is splitter into lines and assigning to key value pairs using map transformation in spark.
+
+
+5.Reducer function in which accumulator to hold the common pairs using intersect action in spark.
 
 
 
-
-**Reduce Function:** In Reduce functions we are passing the Map results, then reducer is displaying the list of friends when a user is visited.
-
-
-
-**Main Function**: In main function, we are running the jobs for map and reduce.
-
-
+6.Using flatmap transformation in which to map 0 or more than one output values to assign for keys ,reducebykey as a spark action and store the textfile using for loop
 
 
 **Output:**
+
+
+# **2. Create  a  Spark  DataFrame  using   datasets and perform queries**
+
+**Approach:**
+
+ 
+   
+**Workflow:**
+**Codesnippets and explaination:**
+** Output:**
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+   
+
+
+ 
+  
+
+
+# **3. Twitter Streaming using spark**
+
+ 
+
+
+**Workflow:**
+**Code snippets and explaination:**
+
+
+
+ ** Output:**
+
+
+ 
+
+
+# **4. PangRank**
+ 
+
+**Workflow:**
+**Code snippets and explanation:**
+** Output:**
+
+ 
+
+ 
+
+ 
+
+
+	 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+	
+
+
+### **2.Advantages of using graphx instead of RddS**
+**Speed:**
+
+GraphX competes on performance with the fastest graph systems while retaining Spark's flexibility, fault tolerance, and ease of use.
+
+**Flexibility:**
+
+GraphX unifies ETL, exploratory analysis, and iterative graph computation within a single system. You can use the same data as both graphs and collections,transform and join. graphs with RDDs efficiently, and write custom iterative graph algorithms using the pregel API.
+
+
+# **Conclusion:**
+
+Spark inbuilt libraries and their functionality helps us to enhance our coding skills mainly in dataframe,graphframe and streaming contexts.
+
+# **Team Contribution:**
+
+**Task 1** done by Sravanthi Somalaraju (29) ( program and implementation)-100%
+
+**Task 2** done by Anusha Konakalla(11) ( Queries and implementation)-100%
+
+**Task 3** done by Anusha Konakalla (11) ( Twitter Streaming using spark)-100%
+
+**Task 4** done by Sravanthi Somalaraju (29) ( program and implementation)-100%
+
+**Github Wiki** done by Anusha mupalla(19)-100%
+
+**Video **is done by Sravanthi Somalaraju (29)-50% and Anusha Konakalla (11) -50%
+
+**Report** done by Anusha mupalla(19)-100% 
+
+**Video Link: **
+
+# **References:**
+
+https://spark.apache.org/graphx/
+
+https://docs.databricks.com/spark/latest/graph-analysis/graphframes/graph-analysis-tutorial.html
+
+
+
+
 
 
