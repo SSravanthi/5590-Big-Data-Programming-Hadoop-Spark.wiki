@@ -73,6 +73,9 @@ MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Sc
 
 ![](https://github.com/SSravanthi/5590-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/Documentation/Logistic_output.PNG)
 
+
+## **VIDEO LINK:** [https://youtu.be/Y5pjJEvQtdU](https://youtu.be/Y5pjJEvQtdU)
+
 ##**Reference:**
 
 •Machine  Learning Library (MLlib)Guide
